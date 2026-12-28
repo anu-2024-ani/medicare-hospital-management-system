@@ -32,6 +32,7 @@ medicare_hospital_management/
 │   ├── DATABASE.md
 │   ├── DEPLOYMENT.md
 │   └── ER_DIAGRAM.md
+│   └── GITHUB_GUIDE.md
 ├── includes/
 │   ├── footer.php
 │   ├── functions.php
