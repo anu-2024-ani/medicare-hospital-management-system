@@ -1,0 +1,13 @@
+# Local environment
+.env
+.DS_Store
+Thumbs.db
+
+# Editor / OS files
+.vscode/
+.idea/
+*.log
+
+# Do not commit real exports or backups
+*.sql.gz
+*.bak
